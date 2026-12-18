@@ -1,0 +1,25 @@
+{
+  "name": "hros-mail-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Vercel SMTP mail microservice for HROS",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.10.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "@types/nodemailer": "^6.4.17",
+    "@vercel/node": "^4.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
